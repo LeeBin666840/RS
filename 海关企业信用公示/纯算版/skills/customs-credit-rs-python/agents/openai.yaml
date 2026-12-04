@@ -1,0 +1,4 @@
+interface:
+  display_name: "海关信用公示 · 纯 Python"
+  short_description: "纯 Python 海关 RS 校验、企业查询协议与响应解密，保留验证码会话供 AI 接入"
+  default_prompt: "使用 $customs-credit-rs-python 处理海关信用公示首页或企业查询，保留同一验证码会话并输出解密 JSON，分别报告协议和业务结果。"

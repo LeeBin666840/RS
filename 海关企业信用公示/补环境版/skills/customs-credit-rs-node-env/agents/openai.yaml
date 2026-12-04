@@ -1,0 +1,4 @@
+interface:
+  display_name: "海关信用公示 · 补环境"
+  short_description: "使用 requests 与 Node.js/sdenv 补环境验证海关企业信用公示首页"
+  default_prompt: "使用 $customs-credit-rs-node-env 获取海关信用公示首页，说明 CookieJar、执行时序和关键环境补充。"

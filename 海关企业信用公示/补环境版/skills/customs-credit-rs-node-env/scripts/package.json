@@ -1,0 +1,13 @@
+{
+  "name": "customs-credit-rs-node-env",
+  "version": "1.0.0",
+  "private": true,
+  "description": "China Customs credit homepage requests + Node/sdenv Cookie solver",
+  "engines": {
+    "node": ">=24.3.0 <25"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "sdenv": "1.1.3"
+  }
+}

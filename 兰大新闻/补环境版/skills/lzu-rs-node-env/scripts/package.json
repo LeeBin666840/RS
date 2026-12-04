@@ -1,0 +1,11 @@
+{
+  "name": "lzu-rs-node-env",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restored requests + Node.js + sdenv implementation",
+  "engines": { "node": ">=24.3.0 <25" },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "sdenv": "1.1.3"
+  }
+}

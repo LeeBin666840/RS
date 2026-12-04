@@ -1,0 +1,4 @@
+interface:
+  display_name: "深圳大学总医院：纯 Python 瑞数栏目"
+  short_description: "纯 Python 计算深圳大学总医院栏目瑞数 Cookie，获取正常列表并解释解码加密"
+  default_prompt: "使用 $sugh-rs-python 获取深圳大学总医院栏目 624，输出 RS Cookie 和列表 text，解释 51 项配置解码、本站字段及加密流程。"

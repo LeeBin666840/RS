@@ -1,0 +1,4 @@
+interface:
+  display_name: "NMPA 瑞数补环境"
+  short_description: "使用 requests 与 Node.js/sdenv 执行当前 NMPA 校验脚本并解析列表"
+  default_prompt: "使用 $nmpa-rs-node-env 获取药品监管工作列表，并解释 CookieJar、document.all 与执行时序。"

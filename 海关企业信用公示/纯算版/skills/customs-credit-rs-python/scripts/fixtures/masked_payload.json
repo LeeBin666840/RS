@@ -1,0 +1,49 @@
+{
+  "source": "synthetic test data; no captured session or credential",
+  "seed": 123456789,
+  "masked_hex": "ed20dc3d4c89b88990bb029bc0c29a6caed0a7d55ca5c4afbd56d0f06090810af55b472c26a1e24aa58d1e7182641f568cc07fdede0720474f33dca5ac9ee5edca2d33cb44eb9f8db20c8d275fa2c51f8826b327997c1d3d2e0dce260533d43bdfcc5a117a98c1a79fa9ed5daf4ef1252442cfcb76116174cd86d1a08f0e9b39f34a332eb349f211f348661f9733c5880aa87b0fb91e41304e",
+  "expected_lengths": [
+    [
+      3,
+      55
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      4,
+      15
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      13,
+      1
+    ]
+  ],
+  "ua_crc_hex": "01020304",
+  "path_crc_hex": "05060708"
+}

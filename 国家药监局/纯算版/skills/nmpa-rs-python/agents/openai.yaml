@@ -1,0 +1,4 @@
+interface:
+  display_name: "NMPA 瑞数纯 Python"
+  short_description: "使用 requests 和纯 Python 计算 NMPA 当前校验 Cookie 并解析列表"
+  default_prompt: "使用 $nmpa-rs-python 获取药品监管工作列表，并说明本次配置解码和 Cookie 加密流程。"

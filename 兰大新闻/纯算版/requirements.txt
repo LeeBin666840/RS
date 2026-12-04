@@ -1,0 +1,4 @@
+requests==2.34.2
+beautifulsoup4==4.14.3
+esprima==4.0.1
+pycryptodome==4.7.0

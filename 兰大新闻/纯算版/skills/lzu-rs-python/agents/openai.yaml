@@ -1,0 +1,4 @@
+interface:
+  display_name: "兰大新闻 · Python 算法版"
+  short_description: "使用纯 Python 算法与 requests 获取兰大新闻并验证正文"
+  default_prompt: "使用 $lzu-rs-python 抓取指定兰大新闻页面，验证 412 到 200 并说明校验流程。"

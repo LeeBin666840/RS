@@ -1,0 +1,4 @@
+interface:
+  display_name: "深圳大学总医院：Node.js 补环境"
+  short_description: "使用 requests 与 Node.js 补环境执行深圳大学总医院校验，取得正常栏目列表"
+  default_prompt: "使用 $sugh-rs-node-env 获取深圳大学总医院栏目 624，输出本轮 RS Cookie 和正常列表 text，并记录服务端验收结果。"

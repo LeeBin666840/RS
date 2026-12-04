@@ -1,0 +1,4 @@
+interface:
+  display_name: "兰大新闻 · Node 补环境版"
+  short_description: "使用 requests 与 Node.js 补环境生成兰大新闻校验 Cookie"
+  default_prompt: "使用 $lzu-rs-node-env 运行兰大新闻补环境版本，输出 RS Cookie 与正文，并验证 HTTP 200。"
